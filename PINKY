@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+font-family: 'RALEWAY', sans-serif;
+text-align: center;
+background: linear-gradient(#E0B4F1,white,#E5C6F1);
+/*This will give background color in gradient effect*/
+}
+</style>
+</head>
+<body align="center">
+<h1 style="text-align:center;"><u>OUR SCHOOL</u></h1>
+<img src="school.png" alt="school" width="260" height="160">
+<h2> OUR SCHOOL'S NAME IS OXFORD PUBLIC SCHOOL</h2>
+<p> OUR SCHOOL WAS ESTABLISHED IN 1990<br>
+OUR SCHOOL HAVE 2 BRANCHES IN THIRUNINRAVUR<br>
+WE HAVE  MANY PRACTICAL LABS AND ECAs
+<br> OUR ALL TEACHERS ARE VERY FRIENDLY
+<br> EDUCATION A NECESSITY IS OUR TAGLINE </p>
+<h1> GALLERY </h1>
+<img src="school1.png" alt="school1" >
+<img src="school2.png" alt="school2">
+<img src="school3.png" alt="school3">
+</body>
+</html>
+
